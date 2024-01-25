@@ -2,7 +2,7 @@
 ### _Maetría en ingeniería de software_
 ### _Universidad de los andes_
 
-### Grupo 19
+### Grupo 9
 
 ### Integrante:
 * Milady Cristina Guapacha Montoya
