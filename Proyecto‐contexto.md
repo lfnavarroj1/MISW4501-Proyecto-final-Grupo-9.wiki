@@ -1,0 +1,1 @@
+Diseñar y construir una aplicación para brindar entrenamientos, monitoreo durante y despues de una rutina y servicios complementarios, a personas no deposrtitas, ubicadas en la región de latinoamerica.
