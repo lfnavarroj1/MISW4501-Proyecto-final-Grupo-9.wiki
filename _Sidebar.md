@@ -1,4 +1,4 @@
-## [1. Equipo de desarrollo]()
+## [1. Equipo de desarrollo](Equipo-de-desarrollo)
 * [Conformación](Conformación)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Acuerdos de equipo]()
