@@ -4,9 +4,9 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 ## Repositorios
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|Poyecto-final-Frontend-Grupo09|[Link]()|Desarrollo de la aplicación web del proyecto|
-|Poyecto-final-Backend-Grupo09|[Link]()|Desarrollo de las funcionalidades backend del proyecto|
-|Poyecto-final-Mobile-Grupo09|[Link]()|Desarrollo de la aplicación móvil del proyecto|
+|Proyecto-final-Frontend-Grupo09|[Link]()|Desarrollo de la aplicación web del proyecto|
+|Proyecto-final-Backend-Grupo09|[Link]()|Desarrollo de las funcionalidades backend del proyecto|
+|Proyecto-final-Mobile-Grupo09|[Link]()|Desarrollo de la aplicación móvil del proyecto|
 
 ## Ramas
 |Nombre rama   |Propósito   |
