@@ -3,7 +3,7 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Acuerdos de equipo]()
 ----------------------------
-## [2. Proyecto]()
+## [2. Proyecto](proyecto)
 * [Contexto](Proyecto‐contexto)
 * [Mapa de historias de Usuario]()
 * [Acta de constitución]()
