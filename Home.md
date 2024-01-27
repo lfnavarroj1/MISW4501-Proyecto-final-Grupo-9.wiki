@@ -1,5 +1,5 @@
 # PROYECTO FINAL 1
-### _Maetría en ingeniería de software_
+### _Maestría en Ingeniería de software_
 ### _Universidad de los andes_
 
 ### Grupo 9
