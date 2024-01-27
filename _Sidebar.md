@@ -1,4 +1,10 @@
-## Semana 1
+## [1. Equipo de desarrollo](1.-Equipo-de-desarrollo)
+* [Conformación]()
+* [Flujo de trabajo]()
+* [Canvas del equipo]()
+* [Cálculo de la velocidad del equipo]()
+* [Estrategias para el desarollo]()
+----------------------------
 ## Semana 2
 ## Semana 3
 ## Semana 4
