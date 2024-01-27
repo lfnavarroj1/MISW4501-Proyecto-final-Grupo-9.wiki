@@ -7,5 +7,7 @@
 * [Contexto](Proyecto‐contexto)
 * [Mapa de historias de Usuario]()
 * [Acta de constitución]()
+* [Tablero del proyecto]()
 * [Historias de usuario]()
+* [Documento del proyecto - Entrega 1 - 28/01/2024]()
 ----------------------------
