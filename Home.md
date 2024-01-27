@@ -1,4 +1,4 @@
-# Proyecto final 1
+# PROYECTO FINAL 1
 ### _Maetría en ingeniería de software_
 ### _Universidad de los andes_
 
