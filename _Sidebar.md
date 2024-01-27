@@ -1,5 +1,5 @@
 ## [1. Equipo de desarrollo]()
-* [Conformación](Equipo-de-desarrollo)
+* [Conformación](Conformación)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Acuerdos de equipo]()
 ----------------------------
