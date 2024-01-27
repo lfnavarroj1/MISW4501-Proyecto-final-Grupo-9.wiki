@@ -1,11 +1,12 @@
 # GitFlow #
-A continuación se propone un flujo de trabajo base para el desarrollo del proyecto del curso.
+A continuación se propone un flujo de trabajo base para el desarrollo del proyecto final.
 
 ## Repositorios
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|MISW4201-202311-Frontend-Grupo10|[Link](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Frontend-Grupo10)|Capa de presentación de En Forma|
-|MISW4201-202311-Backend-Grupo10|[Link](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Backend-Grupo10)|Capa de lógica de En Forma|
+|Poyecto-final-Frontend-Grupo09|[Link]()|Desarrollo de la aplicación web del proyecto|
+|Poyecto-final-Backend-Grupo09|[Link]()|Desarrollo de las funcionalidades backend del proyecto|
+|Poyecto-final-Mobile-Grupo09|[Link]()|Desarrollo de la aplicación móvil del proyecto|
 
 ## Ramas
 |Nombre rama   |Propósito   |
@@ -17,8 +18,8 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 | Features | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
 ## Flujo
-![image](https://user-images.githubusercontent.com/31069035/217922597-604930b5-8f91-44cf-a241-e1af61b28036.png)
-  
+![Flujo GitFLow](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/assets/111647103/549c6c20-05d8-4e70-95aa-8fd63096ae15)
+
 ## Acuerdos  
 | Acción   | Quién   | Cuándo   | Descripción/Dónde   |
 |---|---|---|---|
