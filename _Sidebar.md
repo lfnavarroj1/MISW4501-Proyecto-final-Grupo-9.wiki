@@ -7,7 +7,7 @@
 * [Contexto](Proyecto‐contexto)
 * [Mapa de historias de Usuario]()
 * [Acta de constitución]()
-* [Tablero del proyecto]()
+* [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
 * [Historias de usuario]()
 * [Documento del proyecto - Entrega 1 - 28/01/2024]()
 ----------------------------
