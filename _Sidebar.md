@@ -11,4 +11,3 @@
 * [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
 * [Documento del proyecto - Entrega 1 - 28/01/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14078451/Documento.del.proyecto.-.Entrega.1.-.Grupo.09.pdf)
 ----------------------------
-[Documento del proyecto - Entrega 1 - Grupo 09.pdf]()
