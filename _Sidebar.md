@@ -5,7 +5,7 @@
 ----------------------------
 ## [2. Proyecto](proyecto)
 * [Contexto](Proyecto‐contexto)
-* [Mapa de historias de Usuario]()
+* [Mapa de historias de Usuario](mapa-de-historias-de-usuarios)
 * [Acta de constitución]()
 * [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
 * [Historias de usuario]()
