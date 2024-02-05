@@ -11,4 +11,7 @@
 * [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
 * [Documento del proyecto - Entrega 1 - 28/01/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14078531/Documento.del.proyecto.-.Entrega.1.-.Grupo.09.pdf)
 * [Video entrega - Entrega 1 - 28/01/2024](https://uniandes.voicethread.com/share/26147196/)
+* [Documento del proyecto - Entrega 2 - 04/02/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14160032/Documento.del.proyecto.-.Entrega.2.pdf)
+* [Video entrega - Entrega 1 - 04/02/2024](https://uniandes.voicethread.com/share/26519176/)
 ----------------------------
+
