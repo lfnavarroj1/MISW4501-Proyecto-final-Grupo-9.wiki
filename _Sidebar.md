@@ -6,7 +6,7 @@
 ## [2. Proyecto](proyecto)
 
 * [Contexto](Proyecto‐contexto)
-* [Mapa de historias de Usuario](Mapa-de-Historias-de-Usuario)
+* [Mapa de historias de Usuario](Mapa-de-historias-de-usuarios)
 * [Acta de constitución](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14078436/Equipo9-Acta-de-Constitucion.pdf)
 * [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
 * [Historias de usuario]()
