@@ -9,7 +9,7 @@
 * [Mapa de historias de Usuario](Mapa-de-historias-de-usuarios)
 * [Acta de constitución](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14078436/Equipo9-Acta-de-Constitucion.pdf)
 * [Tablero del proyecto](https://github.com/users/lfnavarroj1/projects/1)
-* [Historias de usuario]()
+* [Historias de usuario](Historias-de-Usuario#historias-de-usuario-para-sportapp)
 * [Backlog de arquitectura]()
 * [Documento del proyecto - Entrega 1 - 28/01/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14078531/Documento.del.proyecto.-.Entrega.1.-.Grupo.09.pdf)
 * [Video entrega - Entrega 1 - 28/01/2024](https://uniandes.voicethread.com/share/26147196/)
