@@ -18,4 +18,7 @@
 * [Video entrega - Entrega 2 - 04/02/2024](https://uniandes.voicethread.com/share/26519176/)
 ----------------------------
 * [Documento del proyecto - Entrega 3 - 11/02/2024]()
-* [Video entrega - Entrega 3 - 11/02/2024]()
+* [Video entrega - Entrega 3 - 11/02/2024](https://uniandes.voicethread.com/share/26785505/)
+
+
+
