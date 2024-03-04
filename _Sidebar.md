@@ -28,6 +28,9 @@
 * [Documento del proyecto - Entrega 5 Grupo 09.pdf - 25/02/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14399174/Documento.del.proyecto.-.Entrega.5.pdf)
 * [Video entrega - Entrega 5 - 25/02/2024](https://uniandes.voicethread.com/share/27130573/)
 
+----------------------------
+* [Documento del proyecto - Entrega 6 Grupo 09.pdf - 03/03/2024](https://github.com/lfnavarroj1/MISW4501-Proyecto-final-Grupo-9/files/14476248/Documento.del.proyecto.-.Entrega.6.pdf)
+* [Video entrega - Entrega 6 - 03/03/2024](https://uniandes.voicethread.com/share/27274987/)
 
 
 
